@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="Style/style.css">
+    </head>
+    <body>
+
+        <!-- NAVBAR ############################### -->
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Mbadokin</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Promo</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="#">Order</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Other
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                    </li>
+                    
+                </ul>
+
+
+                <button type="button" class="btn btn-primary srch-btn" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search src-icn" viewBox="0 0 16 16">
+                    <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                    </svg>
+                </button>
+
+                <button type="button" class="btn btn-primary basket-btn" disabled><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-basket basket" viewBox="0 0 16 16">
+                    <path d="M5.757 1.071a.5.5 0 0 1 .172.686L3.383 6h9.234L10.07 1.757a.5.5 0 1 1 .858-.514L13.783 6H15a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1v4.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 1 13.5V9a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h1.217L5.07 1.243a.5.5 0 0 1 .686-.172zM2 9v4.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V9zM1 7v1h14V7zm3 3a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 4 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 6 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3A.5.5 0 0 1 8 10m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5m2 0a.5.5 0 0 1 .5.5v3a.5.5 0 0 1-1 0v-3a.5.5 0 0 1 .5-.5"/>
+                    </svg> Order
+                </button>
+                <!-- <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form> -->
+                </div>
+            </div>
+        </nav>
+
+        <!-- POSTER   ############################### -->
+        <div id="carouselExampleDark" class="carousel carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active c-div" data-bs-interval="10000">
+                <img src="Assest/Images/pict1.jpg" class="d-block w-100 c-img" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>First slide label</h5>
+                    <p>Some representative placeholder content for the first slide.</p>
+                </div>
+                </div>
+                <div class="carousel-item c-div" data-bs-interval="2000">
+                <img src="Assest/Images/pict2.jpg" class="d-block w-100 c-img" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Second slide label</h5>
+                    <p>Some representative placeholder content for the second slide.</p>
+                </div>
+                </div>
+                <div class="carousel-item c-div">
+                <img src="Assest/Images/pict3.jpg" class="d-block w-100 c-img" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Third slide label</h5>
+                    <p>Some representative placeholder content for the third slide.</p>
+                </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+
+        <p class="h2 src-ttl">Find Your Favorite Food</p>
+
+        <form class="d-flex src-bar" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+
+
+        <div class="d-flex p-2 gap-3 justify-content-center align-content-around flex-wrap menu">
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/pict1.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Goreng China</h5>
+                    <p class="card-text">Mie Goreng yang dimasak oleh orang cina, dengan bahan bahan yang ga asli berasal dari china.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/menu1.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Goreng Jawa</h5>
+                    <p class="card-text">Mie Goreng yang dimasak oleh orang Jawa, dengan bahan bahan yang asli berasal dari JAWA.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/menu3.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Goreng Sunda</h5>
+                    <p class="card-text">Mie Goreng yang ga dimasak oleh orang Sunda, dengan bahan bahan yang ga asli berasal dari china.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/menu2.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Kuah China</h5>
+                    <p class="card-text">Mie kuah yang dimasak oleh orang cina, dengan bahan bahan yang ga asli berasal dari china.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/pict2.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Goreng China</h5>
+                    <p class="card-text">Mie Goreng yang dimasak oleh orang cina, dengan bahan bahan yang ga asli berasal dari china.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/pict3.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Goreng China</h5>
+                    <p class="card-text">Mie Goreng yang dimasak oleh orang cina, dengan bahan bahan yang ga asli berasal dari china.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+                <img src="Assest/Images/menu4.jpg" class="card-img-top crd-img" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Mie Goreng China</h5>
+                    <p class="card-text">Mie Goreng yang dimasak oleh orang cina, dengan bahan bahan yang ga asli berasal dari china.</p>
+                    <a href="#" class="btn btn-primary">Order</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="p-5 text-center bg-body-tertiary"> 
+            
+            <div class="saran">
+                <div class="mb-3">
+                    <label for="exampleFormControlTextarea1" class="form-label lbl-saran">Berikan Saran</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                </div>
+            </div>
+            
+            <button type="button" class="btn btn-primary basket-btn" disabled><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-send-fill" viewBox="0 0 16 16">
+                <path d="M15.964.686a.5.5 0 0 0-.65-.65L.767 5.855H.766l-.452.18a.5.5 0 0 0-.082.887l.41.26.001.002 4.995 3.178 3.178 4.995.002.002.26.41a.5.5 0 0 0 .886-.083zm-1.833 1.89L6.637 10.07l-.215-.338a.5.5 0 0 0-.154-.154l-.338-.215 7.494-7.494 1.178-.471z"/>
+                </svg> Kirim    
+            </button>
+
+            <div class="container py-5">
+            <p class="col-lg-8 mx-auto lead">
+                "Terima kasih telah mengunjungi Mbadokin! Kami sangat menghargai setiap saran dan masukan yang Anda berikan. Saran Anda akan membantu kami untuk terus meningkatkan layanan dan kualitas makanan kami. Jangan ragu untuk berbagi pengalaman Anda dengan kami, karena kami ingin memastikan bahwa setiap kunjungan Anda ke Mbadokin selalu menyenangkan dan memuaskan. Terima kasih atas dukungan Anda!"
+            </p> 
+            </div> 
+
+            
+        </div>
+
+
+
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>

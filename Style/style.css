@@ -1,0 +1,64 @@
+.c-div {
+    height: 600px;
+}
+.c-img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+.basket {
+    margin-bottom: 5px;
+}
+
+.basket-btn {
+    margin-right: 10px;
+}
+
+.srch-btn {
+    padding-top: 6px;
+    margin-right: 10px;
+}
+
+.src-icn {
+    margin-bottom: 5px;
+}
+
+.src-bar {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.src-ttl {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+
+.crd-img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.menu {
+    height: 850px;
+}
+
+.saran {
+    width: 60%;
+    margin: auto;
+    
+}
+
+.lbl-saran {
+    font-weight: 500;
+    color: rgb(97, 97, 97);
+    font-size: 1.25rem;
+}
